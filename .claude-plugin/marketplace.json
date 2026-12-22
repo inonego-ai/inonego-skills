@@ -5,14 +5,14 @@
     "name": "inonego"
   },
   "metadata": {
-    "description": "inonego의 작업 계획과 개발 스킬 모음",
+    "description": "inonego의 개발 스킬 모음",
     "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "inonego-skills",
       "source": "./",
-      "description": "inonego의 작업 계획과 개발 스킬 모음",
+      "description": "inonego의 개발 스킬 모음",
       "version": "1.1.1",
       "author": {
         "name": "inonego"

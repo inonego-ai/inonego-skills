@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center">inonego-skills</h1>
-  <p align="center">Codex와 Claude Code용 작업 계획·개발 스킬 플러그인</p>
+  <p align="center">Codex와 Claude Code용 개발 스킬 플러그인</p>
 </p>
 
 <p align="center">
