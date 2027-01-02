@@ -1,0 +1,6 @@
+interface:
+  display_name: "newnewnew"
+  short_description: "라이브러리를 골라 새 프로젝트의 설계서와 뼈대를 만듭니다"
+  default_prompt: "Use $inonego-skills:newnewnew to design and scaffold a new project."
+policy:
+  allow_implicit_invocation: true
